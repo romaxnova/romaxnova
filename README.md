@@ -8,6 +8,8 @@
 
 <a href="cases/santeflex.md"><img src="assets/card-santeflex.svg" alt="Santeflex: an AI healthcare navigator for France." width="100%"></a>
 
+<a href="https://github.com/romaxnova/crypto-patrol"><img src="assets/card-cryptopatrol.svg" alt="CryptoPatrol: screens an Ethereum address against sanctions lists, maps its counterparties and explains the risk rating." width="100%"></a>
+
 ## Open source
 
 | | | |
@@ -17,6 +19,7 @@
 | <img src="https://raw.githubusercontent.com/romaxnova/telegram-connector/HEAD/assets/icon.png" width="28" alt=""> | [Telegram connector](https://github.com/romaxnova/telegram-connector) | Chats, channels, files and bots |
 | <img src="https://raw.githubusercontent.com/romaxnova/immo-connector/HEAD/assets/icon.png" width="28" alt=""> | [Property connector](https://github.com/romaxnova/immo-connector) | French property prices, energy ratings and risks |
 | <img src="https://raw.githubusercontent.com/romaxnova/idfm-connector/HEAD/assets/icon.png" width="28" alt=""> | [Paris transport connector](https://github.com/romaxnova/idfm-connector) | Live Paris-region transport, tuned for voice |
+| 🛡️ | [CryptoPatrol](https://github.com/romaxnova/crypto-patrol) | Sanctions screening and counterparty mapping for Ethereum addresses, built on AML tooling work at BNP Paribas |
 
 ## Stack
 
