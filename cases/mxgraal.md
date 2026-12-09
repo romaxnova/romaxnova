@@ -12,7 +12,7 @@ mxGraal puts that whole loop in one conversation. I started it as a proof of con
 
 ## What the team uses it for
 
-<img src="../assets/mxgraal-use-cases.svg" alt="Six uses: analyse a case, trace code and versions, analyse data, test and validate, document, debug an environment." width="100%">
+<img src="../assets/mxgraal-use-cases.svg" alt="Six uses: analyse a case, trace code and versions, analyse data, test a new feature, document, debug an environment." width="100%">
 
 ## One investigation, step by step
 
@@ -21,7 +21,7 @@ mxGraal puts that whole loop in one conversation. I started it as a proof of con
 ## Examples from real use
 
 - **Did the batch run?** Asked whether a batch ran on an environment, it locates the environment, checks that the services are healthy, queries the database read-only and reports each session with its status.
-- **Does the feature meet its acceptance criteria?** Given a story and a deployment, it reads the criteria, inspects the code change, calls the live API and reports which criteria pass and which one fails, down to the line of code responsible.
+- **Does the new feature meet its acceptance criteria?** This is how we test features of the P&L Attribution module. Given a story and a deployment, it reads the criteria, inspects the code change, calls the live API and reports which criteria pass and which one fails, down to the line of code responsible.
 - **Is this difference expected?** It reads the result files of a regression pack and separates the differences explained by a known fix from the ones caused by something else.
 - **Why is the web client down?** It found the root cause in the startup logs in about five minutes, without restarting or changing anything.
 

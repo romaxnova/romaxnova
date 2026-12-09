@@ -2,7 +2,7 @@
 
 ## Selected work
 
-<a href="cases/mxgraal.md"><img src="assets/card-mxgraal.svg" alt="mxGraal: an AI workbench for finance consultants, built at Murex. Used by the team for case investigation, code and data checks, and test automation." width="100%"></a>
+<a href="cases/mxgraal.md"><img src="assets/card-mxgraal.svg" alt="mxGraal: an AI workbench for finance consultants, built at Murex. Used by the team for case investigation, code and data checks, and feature testing." width="100%"></a>
 
 <a href="cases/connectors.md"><img src="assets/card-connectors.svg" alt="Connectors: a personal assistant across Gmail, Drive, WhatsApp and Telegram, built as open-source MCP servers." width="100%"></a>
 
