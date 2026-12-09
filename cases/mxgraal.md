@@ -1,10 +1,10 @@
-# AI workbench for finance consultants
+# mxGraal: an AI workbench for finance consultants
 
 *Built at Murex, 2026. Internal tool: this page describes what it does, not the code or any client data.*
 
 ## What it is
 
-A workbench for the finance consultants who support a capital-markets platform. It started as a citizen-developer proof of concept inside the finance team, and it speeds up the routine work of a consultant: analysing a case, reading code, checking data and running tests.
+mxGraal is a workbench for the finance consultants who support a capital-markets platform. It started as a citizen-developer proof of concept inside the finance team, and it speeds up the routine work of a consultant: analysing a case, reading code, checking data and running tests.
 
 Three ideas hold it together: it leverages the team's domain expertise, it is connected to the tools we use every day, and it is safe by design.
 
