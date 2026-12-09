@@ -8,9 +8,7 @@ mxGraal is a workbench for the finance consultants who support a capital-markets
 
 Three ideas hold it together: it leverages the team's domain expertise, it is connected to the tools we use every day, and it is safe by design.
 
-| 12 | 20 | 68 | 848 |
-|---|---|---|---|
-| domain skills | connectors and tools | solution notes in the shared base | automated regression tests |
+<img src="../assets/stats-mxgraal.svg" alt="12 domain skills, 20 connectors and tools, 68 solution notes in the shared base, 848 automated regression tests" width="100%">
 
 ## Domain skills
 
@@ -40,17 +38,21 @@ What a consultant touches in a day, reachable from one conversation:
 
 Two surfaces on one shared foundation.
 
-```
-  IDE agent (VS Code)                   Gateway (web)
-  GitHub Copilot driven by the          Chainlit chat UI, LangGraph supervisor
-  repository instructions               with checkpointed state
-  5 specialised agents                  6 specialists: investigate, verify,
-  full skill catalogue                  compare, document, plan, ask
-            \                              /
-     shared foundation: skills (SKILL.md) and
-     connector scripts in PowerShell and Python
-          /                |                 \
-  domain knowledge    corporate systems    platform environments
+```mermaid
+flowchart TB
+    subgraph S[Two surfaces]
+        IDE["<b>IDE agent</b><br/>GitHub Copilot + repository instructions<br/>5 specialised agents"]
+        GW["<b>Web gateway</b><br/>Chainlit UI + LangGraph supervisor<br/>6 specialists"]
+    end
+    F["<b>Shared foundation</b><br/>skills (SKILL.md) and connector scripts<br/>PowerShell and Python"]
+    K["Domain knowledge<br/>12 skills, solution notes, defects"]
+    C["Corporate systems<br/>tickets, cases, code, wiki, docs"]
+    E["Platform environments<br/>services, logs, read-only databases"]
+    IDE --> F
+    GW --> F
+    F --> K
+    F --> C
+    F --> E
 ```
 
 In the gateway, tools are scoped per task and per deployment profile, with a read-only mode and a dev mode.

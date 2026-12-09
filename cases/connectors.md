@@ -8,6 +8,19 @@ Official connectors give a model one account of one service at a time. That is e
 
 So I built the Google, WhatsApp and Telegram connectors as one system. They hand files to each other directly, they do the document work on the server, and none of it depends on the model having a code sandbox. The result behaves like a personal assistant, and it works the same from a phone or in voice mode as on a desktop.
 
+```mermaid
+flowchart LR
+    U(["You, by text or voice"]) --> CL["Claude"]
+    CL --> G["<b>Google</b><br/>Gmail, Calendar, Drive, Sheets<br/>several accounts"]
+    CL --> W["<b>WhatsApp</b><br/>chats, groups, files"]
+    CL --> T["<b>Telegram</b><br/>chats, channels, bots"]
+    W <-. files .-> G
+    T <-. files .-> G
+    W <-. files .-> T
+```
+
+*Files travel between the servers directly (dotted lines), never through the model.*
+
 | Connector | What it gives the model |
 |---|---|
 | [g-spot-assistant](https://github.com/romaxnova/g-spot-assistant) | Gmail, Calendar, Drive and Sheets across several Google accounts at once |

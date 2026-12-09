@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="Roman, AI engineer and product manager">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141b25"/><stop offset="1" stop-color="#0c1016"/></linearGradient></defs>
+<rect width="860" height="250" rx="18" fill="url(#g)"/>
+<rect x="0.5" y="0.5" width="859" height="249" rx="18" fill="none" stroke="#2a3441"/>
+<g opacity="0.9"><circle cx="716" cy="92" r="46" fill="#b78cff" fill-opacity="0.9"/><circle cx="772" cy="140" r="46" fill="#f4835a" fill-opacity="0.85"/><circle cx="690" cy="158" r="46" fill="#35c2b0" fill-opacity="0.85"/></g>
+<text x="44" y="70" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#8b97a8" letter-spacing="2.5">PARIS · AI ENGINEERING · PRODUCT</text>
+<text x="44" y="132" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Roman</text>
+<text x="44" y="172" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="600" fill="#e8ecf1">AI engineer and product manager</text>
+<text x="44" y="208" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#aab4c2">I build AI agents that work inside real systems.</text>
+</svg>

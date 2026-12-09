@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" width="860" height="230" role="img" aria-label="mxGraal">
+<rect width="860" height="230" rx="18" fill="#10151c"/>
+<clipPath id="c"><rect width="860" height="230" rx="18"/></clipPath><rect x="0" y="0" width="10" height="230" fill="#b78cff" clip-path="url(#c)"/>
+<rect x="0.5" y="0.5" width="859" height="229" rx="18" fill="none" stroke="#2a3441"/>
+<g fill="none" stroke="#b78cff" stroke-width="3" stroke-linecap="round"><rect x="742" y="30" width="74" height="50" rx="8"/><path d="M756 48l10 8-10 8M776 66h24"/></g>
+<text x="44" y="62" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="-0.5">mxGraal</text>
+<text x="44" y="100" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#aab4c2">An AI workbench for finance consultants: analyse a case,</text>
+<text x="44" y="127" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#aab4c2">read the code, check the data and run the tests in one conversation.</text>
+<rect x="44" y="162" width="165" height="34" rx="17" fill="#b78cff" fill-opacity="0.16" stroke="#b78cff" stroke-opacity="0.5"/><text x="126.5" y="184" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">12 domain skills</text><rect x="219" y="162" width="139" height="34" rx="17" fill="#b78cff" fill-opacity="0.16" stroke="#b78cff" stroke-opacity="0.5"/><text x="288.5" y="184" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">20 connectors</text><rect x="368" y="162" width="200" height="34" rx="17" fill="#b78cff" fill-opacity="0.16" stroke="#b78cff" stroke-opacity="0.5"/><text x="468.0" y="184" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">848 regression tests</text>
+<text x="816" y="186" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#b78cff">Read the case study →</text>
+</svg>

@@ -17,6 +17,16 @@ It ships as a patient-facing app and as a white-label API for insurers and emplo
 
 ## How it is built
 
+```mermaid
+flowchart LR
+    A["Official sources<br/>administrative pages, directories, contracts"] --> B["Extraction<br/>structure and metadata kept"]
+    B --> C["Entity recognition<br/>healthcare terms and bodies"]
+    C --> D["Index<br/>French embeddings + keywords"]
+    D --> E["Agent<br/>answers with sources"]
+    E --> F(["Patient app"])
+    E --> G(["White-label API"])
+```
+
 The hard part is the data. French healthcare administration is written for humans, in HTML, with its own vocabulary.
 
 - Semantic extraction from administrative pages, chunked with structure and metadata kept.

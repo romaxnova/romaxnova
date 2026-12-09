@@ -1,28 +1,27 @@
-# Roman · AI engineer and product manager
-
-I build AI agents that work inside real systems: grounded in domain knowledge, wired to the tools people already use, and safe to hand write access to.
-
-Based in Paris. Background in engineering (ESTACA, INSA Lyon), then AI innovation at BNP Paribas and P&L product management at Murex.
+<img src="assets/banner.svg" alt="Roman, AI engineer and product manager. I build AI agents that work inside real systems." width="100%">
 
 ## Selected work
 
-| | What it is | Read more |
-|---|---|---|
-| **mxGraal** (at Murex) | An AI workbench for finance consultants on a capital-markets platform. From a single conversation it analyses a support case, reads the code, checks the data and runs the tests. 12 domain skills, 20 connectors, used by the team daily. | [Case study](cases/mxgraal.md) |
-| **Santeflex** | AI healthcare navigator for France: practitioner search, out-of-pocket cost simulation, insurance coverage analysis and document understanding. Patient app plus a white-label API for insurers. | [Case study](cases/santeflex.md) · [santeflex.com](https://santeflex.com) |
-| **Connectors** | A personal assistant across Gmail, Calendar, Drive, WhatsApp and Telegram, built as open-source MCP servers. They hand files to each other and do document work on the server, so nothing depends on a code sandbox and it all works from a phone or by voice. | [Case study](cases/connectors.md) |
+<a href="cases/mxgraal.md"><img src="assets/card-mxgraal.svg" alt="mxGraal: an AI workbench for finance consultants, built at Murex. 12 domain skills, 20 connectors, 848 regression tests." width="100%"></a>
+
+<a href="cases/connectors.md"><img src="assets/card-connectors.svg" alt="Connectors: a personal assistant across Gmail, Drive, WhatsApp and Telegram, built as open-source MCP servers." width="100%"></a>
+
+<a href="cases/santeflex.md"><img src="assets/card-santeflex.svg" alt="Santeflex: an AI healthcare navigator for France." width="100%"></a>
 
 ## Open source
 
-- [g-spot-assistant](https://github.com/romaxnova/g-spot-assistant): Gmail, Calendar, Drive and Sheets across several Google accounts, with server-side PDF tools.
-- [whatsapp-connector](https://github.com/romaxnova/whatsapp-connector) and [telegram-connector](https://github.com/romaxnova/telegram-connector): read, search and send, with files moving between connectors.
-- [immo-connector](https://github.com/romaxnova/immo-connector): French property prices, energy ratings and risks from open data.
-- [idfm-connector](https://github.com/romaxnova/idfm-connector): live Île-de-France transport, tuned for voice.
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/romaxnova/g-spot-assistant/HEAD/assets/icon.png" width="28" alt=""> | [g-spot-assistant](https://github.com/romaxnova/g-spot-assistant) | Gmail, Calendar, Drive and Sheets across several accounts |
+| <img src="https://raw.githubusercontent.com/romaxnova/whatsapp-connector/HEAD/assets/icon.png" width="28" alt=""> | [whatsapp-connector](https://github.com/romaxnova/whatsapp-connector) | Chats, groups and shared files |
+| <img src="https://raw.githubusercontent.com/romaxnova/telegram-connector/HEAD/assets/icon.png" width="28" alt=""> | [telegram-connector](https://github.com/romaxnova/telegram-connector) | Chats, channels, files and bots |
+| <img src="https://raw.githubusercontent.com/romaxnova/immo-connector/HEAD/assets/icon.png" width="28" alt=""> | [immo-connector](https://github.com/romaxnova/immo-connector) | French property prices, energy ratings and risks |
+| <img src="https://raw.githubusercontent.com/romaxnova/idfm-connector/HEAD/assets/icon.png" width="28" alt=""> | [idfm-connector](https://github.com/romaxnova/idfm-connector) | Live Paris-region transport, tuned for voice |
 
 ## Stack
 
-TypeScript, Python, SQL · MCP, Anthropic and OpenAI APIs, LangGraph, RAG · PostgreSQL, Docker, Railway, Vercel, GCP
+![TypeScript](https://img.shields.io/badge/TypeScript-10151c?logo=typescript) ![Python](https://img.shields.io/badge/Python-10151c?logo=python) ![MCP](https://img.shields.io/badge/MCP-10151c) ![LangGraph](https://img.shields.io/badge/LangGraph-10151c) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-10151c?logo=postgresql) ![Docker](https://img.shields.io/badge/Docker-10151c?logo=docker) ![Railway](https://img.shields.io/badge/Railway-10151c?logo=railway) ![Vercel](https://img.shields.io/badge/Vercel-10151c?logo=vercel)
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/roman-stadnikov). References and a live demo of mxGraal are available on request.
+[LinkedIn](https://www.linkedin.com/in/roman-stadnikov) · References and a live demo of mxGraal on request.

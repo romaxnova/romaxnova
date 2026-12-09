@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" width="860" height="230" role="img" aria-label="Connectors">
+<rect width="860" height="230" rx="18" fill="#10151c"/>
+<clipPath id="c"><rect width="860" height="230" rx="18"/></clipPath><rect x="0" y="0" width="10" height="230" fill="#f4835a" clip-path="url(#c)"/>
+<rect x="0.5" y="0.5" width="859" height="229" rx="18" fill="none" stroke="#2a3441"/>
+<circle cx="700" cy="52" r="15" fill="#3cc988"/><circle cx="744" cy="52" r="15" fill="#5aa6f0"/><circle cx="788" cy="52" r="15" fill="#f4835a"/>
+<text x="44" y="62" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Connectors</text>
+<text x="44" y="100" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#aab4c2">A personal assistant across Gmail, Drive, WhatsApp and Telegram.</text>
+<text x="44" y="127" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" fill="#aab4c2">Open-source MCP servers that pass files to each other, no sandbox needed.</text>
+<rect x="44" y="162" width="208" height="34" rx="17" fill="#f4835a" fill-opacity="0.16" stroke="#f4835a" stroke-opacity="0.5"/><text x="148.0" y="184" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">5 open-source servers</text><rect x="262" y="162" width="139" height="34" rx="17" fill="#f4835a" fill-opacity="0.16" stroke="#f4835a" stroke-opacity="0.5"/><text x="331.5" y="184" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">Multi-account</text><rect x="411" y="162" width="148" height="34" rx="17" fill="#f4835a" fill-opacity="0.16" stroke="#f4835a" stroke-opacity="0.5"/><text x="485.0" y="184" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8ecf1">Works by voice</text>
+<text x="816" y="186" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f4835a">Read the case study →</text>
+</svg>
