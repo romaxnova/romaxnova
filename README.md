@@ -8,7 +8,7 @@ Based in Paris. Background in engineering (ESTACA, INSA Lyon), then AI innovatio
 
 | | What it is | Read more |
 |---|---|---|
-| **mxGraal** (at Murex) | An AI workbench for finance consultants: one place for a consultant's whole day on a capital-markets platform: analyse a support case, read the code, check the data and run the tests from a single conversation. 12 domain skills, 20 connectors, used by the team daily. | [Case study](cases/mxgraal.md) |
+| **mxGraal** (at Murex) | An AI workbench for finance consultants on a capital-markets platform. From a single conversation it analyses a support case, reads the code, checks the data and runs the tests. 12 domain skills, 20 connectors, used by the team daily. | [Case study](cases/mxgraal.md) |
 | **Santeflex** | AI healthcare navigator for France: practitioner search, out-of-pocket cost simulation, insurance coverage analysis and document understanding. Patient app plus a white-label API for insurers. | [Case study](cases/santeflex.md) · [santeflex.com](https://santeflex.com) |
 | **Connectors** | A personal assistant across Gmail, Calendar, Drive, WhatsApp and Telegram, built as open-source MCP servers. They hand files to each other and do document work on the server, so nothing depends on a code sandbox and it all works from a phone or by voice. | [Case study](cases/connectors.md) |
 
