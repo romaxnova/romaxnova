@@ -23,9 +23,9 @@ flowchart LR
 
 | Connector | What it gives the model |
 |---|---|
-| [g-spot-assistant](https://github.com/romaxnova/g-spot-assistant) | Gmail, Calendar, Drive and Sheets across several Google accounts at once |
-| [whatsapp-connector](https://github.com/romaxnova/whatsapp-connector) | Chats, groups and shared files, as a linked device |
-| [telegram-connector](https://github.com/romaxnova/telegram-connector) | Chats, groups, channels, files and allow-listed bots |
+| [Google connector](https://github.com/romaxnova/g-spot-assistant) | Gmail, Calendar, Drive and Sheets across several Google accounts at once |
+| [WhatsApp connector](https://github.com/romaxnova/whatsapp-connector) | Chats, groups and shared files, as a linked device |
+| [Telegram connector](https://github.com/romaxnova/telegram-connector) | Chats, groups, channels, files and allow-listed bots |
 
 Two more follow the same pattern for single domains: [immo-connector](https://github.com/romaxnova/immo-connector) (French property open data) and [idfm-connector](https://github.com/romaxnova/idfm-connector) (live Paris-region transport, answers short enough to be read aloud).
 

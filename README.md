@@ -12,11 +12,11 @@
 
 | | | |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/romaxnova/g-spot-assistant/HEAD/assets/icon.png" width="28" alt=""> | [g-spot-assistant](https://github.com/romaxnova/g-spot-assistant) | Gmail, Calendar, Drive and Sheets across several accounts |
-| <img src="https://raw.githubusercontent.com/romaxnova/whatsapp-connector/HEAD/assets/icon.png" width="28" alt=""> | [whatsapp-connector](https://github.com/romaxnova/whatsapp-connector) | Chats, groups and shared files |
-| <img src="https://raw.githubusercontent.com/romaxnova/telegram-connector/HEAD/assets/icon.png" width="28" alt=""> | [telegram-connector](https://github.com/romaxnova/telegram-connector) | Chats, channels, files and bots |
-| <img src="https://raw.githubusercontent.com/romaxnova/immo-connector/HEAD/assets/icon.png" width="28" alt=""> | [immo-connector](https://github.com/romaxnova/immo-connector) | French property prices, energy ratings and risks |
-| <img src="https://raw.githubusercontent.com/romaxnova/idfm-connector/HEAD/assets/icon.png" width="28" alt=""> | [idfm-connector](https://github.com/romaxnova/idfm-connector) | Live Paris-region transport, tuned for voice |
+| <img src="https://raw.githubusercontent.com/romaxnova/g-spot-assistant/HEAD/assets/icon.png" width="28" alt=""> | [Google connector](https://github.com/romaxnova/g-spot-assistant) | Gmail, Calendar, Drive and Sheets across several accounts |
+| <img src="https://raw.githubusercontent.com/romaxnova/whatsapp-connector/HEAD/assets/icon.png" width="28" alt=""> | [WhatsApp connector](https://github.com/romaxnova/whatsapp-connector) | Chats, groups and shared files |
+| <img src="https://raw.githubusercontent.com/romaxnova/telegram-connector/HEAD/assets/icon.png" width="28" alt=""> | [Telegram connector](https://github.com/romaxnova/telegram-connector) | Chats, channels, files and bots |
+| <img src="https://raw.githubusercontent.com/romaxnova/immo-connector/HEAD/assets/icon.png" width="28" alt=""> | [Property connector](https://github.com/romaxnova/immo-connector) | French property prices, energy ratings and risks |
+| <img src="https://raw.githubusercontent.com/romaxnova/idfm-connector/HEAD/assets/icon.png" width="28" alt=""> | [Paris transport connector](https://github.com/romaxnova/idfm-connector) | Live Paris-region transport, tuned for voice |
 
 ## Stack
 
