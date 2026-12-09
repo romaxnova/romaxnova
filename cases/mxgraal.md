@@ -1,52 +1,47 @@
 # mxGraal: an AI workbench for finance consultants
 
-*Built at Murex, 2026. Internal tool: this page describes what it does, not the code or any client data.*
+*Built at Murex, 2026. Internal tool: this page explains what it does and how, without code, screens or client data.*
 
-## What it is
+## The work it changes
 
-mxGraal is a workbench for the finance consultants who support a capital-markets platform. It started as a citizen-developer proof of concept inside the finance team, and it speeds up the routine work of a consultant: analysing a case, reading code, checking data and running tests.
+The finance team supports a capital-markets platform. A typical question from a client looks simple: "this trade has no accounting entries after end of day, why?". Answering it is not. The consultant reads the case and its attachments, searches earlier cases and known defects, finds the code change behind the behaviour, checks the data on a test environment, and writes the answer up. Each step is a different tool, and most of the product knowledge needed to connect them lives in people's heads.
 
-Three ideas hold it together: it leverages the team's domain expertise, it is connected to the tools we use every day, and it is safe by design.
+mxGraal puts that whole loop in one conversation. I started it as a proof of concept inside the team and lead the initiative. The team now uses it for its daily work.
 
-<img src="../assets/stats-mxgraal.svg" alt="12 domain skills, 20 connectors and tools, 68 solution notes in the shared base, 848 automated regression tests" width="100%">
+<img src="../assets/mxgraal-before-after.svg" alt="Before: a consultant works across six separate tools. With mxGraal: one conversation reaches all of them and returns a grounded answer." width="100%">
 
-## Domain skills
+## What the team uses it for
 
-Twelve skills carry the team's product know-how: accruals, effective yield, accounting, hedge accounting, transfer pricing, P&L validation, P&L attribution, book of record, market risk, XVA and PFE, finance logs and navigation templates.
+<img src="../assets/mxgraal-use-cases.svg" alt="Six uses: analyse a case, trace code and versions, analyse data, test and validate, document, debug an environment." width="100%">
 
-Each skill packages curated knowledge, known defects, routing signals and scripts. New domains can be added by the team.
+## One investigation, step by step
 
-## Connectors and tools
+<img src="../assets/mxgraal-investigation.svg" alt="The question, then four checks: the support case, what the team already knows, the code, the data. Then a grounded answer with evidence and the next action." width="100%">
 
-What a consultant touches in a day, reachable from one conversation:
+## Examples from real use
 
-- **Cases and tickets.** Case extraction including attachments (Excel, Word, screenshots through OCR), search over historical cases, Jira search, read, create and update, support articles, upgrade-impact notes drafted from defects.
-- **Code and environments.** Perforce changelists, history and diffs, code discovery to locate source, environment versions and deployments, SSH access to services and logs, trace diffs.
-- **Data and testing.** Read-only SQL on platform databases (Sybase, Oracle), the P&L validation API, a universal test runner with seven test suites, a test-case reader for Excel and screenshots.
-- **Documentation and knowledge.** Wiki and Confluence search, read and publish, documentation authoring, Word, Excel and PowerPoint reading and generation, local knowledge bases and solution notes.
+- **Did the batch run?** Asked whether a batch ran on an environment, it locates the environment, checks that the services are healthy, queries the database read-only and reports each session with its status.
+- **Does the feature meet its acceptance criteria?** Given a story and a deployment, it reads the criteria, inspects the code change, calls the live API and reports which criteria pass and which one fails, down to the line of code responsible.
+- **Is this difference expected?** It reads the result files of a regression pack and separates the differences explained by a known fix from the ones caused by something else.
+- **Why is the web client down?** It found the root cause in the startup logs in about five minutes, without restarting or changing anything.
 
-## Use cases
+## Why the team adopted it
 
-- **Analyse a case.** Extract the case and its attachments, check prior solutions and defects, ground the answer in the domain skill. *"Investigate this case: what is the root cause?"*
-- **Trace code and versions.** Go from a defect to the changelist, the diff and the version that carries it.
-- **Analyse data.** Write and run read-only SQL and explain what the data shows. *"This trade has no accounting entries after end of day: why?"*
-- **Test and validate.** Read test cases and configurations, run tests, check services and logs on an environment.
-- **Document.** Draft upgrade impacts and documentation updates from Jira and wiki sources, published only after confirmation.
-- **Navigate and configure.** Find a screen in the navigation tree with its rights, analyse a client's navigation template.
+- **It knows the domain.** The team's own know-how is packaged as skills, one per finance domain: accruals, accounting, hedge accounting, P&L validation, P&L attribution, market risk and others. Anyone on the team can add one.
+- **It works in the tools they already use.** Cases, tickets, source code, test environments, databases and documentation are all reachable from the same conversation.
+- **It can be trusted with real access.** It works with each person's own rights, reads by default, and shows an exact preview before any write. Every reference it cites is checked against the source it came from.
 
-## Architecture
-
-Two surfaces on one shared foundation.
+## How it is built
 
 ```mermaid
 flowchart TB
-    subgraph S[Two surfaces]
-        IDE["<b>IDE agent</b><br/>GitHub Copilot + repository instructions<br/>5 specialised agents"]
-        GW["<b>Web gateway</b><br/>Chainlit UI + LangGraph supervisor<br/>6 specialists"]
+    subgraph S[Two ways in]
+        IDE["<b>In the IDE</b><br/>a coding assistant guided by<br/>the repository's instructions"]
+        GW["<b>In the browser</b><br/>a chat with a supervisor that routes<br/>each request to a specialist"]
     end
-    F["<b>Shared foundation</b><br/>skills (SKILL.md) and connector scripts<br/>PowerShell and Python"]
-    K["Domain knowledge<br/>12 skills, solution notes, defects"]
-    C["Corporate systems<br/>tickets, cases, code, wiki, docs"]
+    F["<b>Shared foundation</b><br/>domain skills and connector scripts"]
+    K["Domain knowledge<br/>skills, solved cases, known defects"]
+    C["Corporate systems<br/>cases, tickets, code, documentation"]
     E["Platform environments<br/>services, logs, read-only databases"]
     IDE --> F
     GW --> F
@@ -55,31 +50,10 @@ flowchart TB
     F --> E
 ```
 
-In the gateway, tools are scoped per task and per deployment profile, with a read-only mode and a dev mode.
-
-## Built to be trusted
-
-- **Your own credentials.** Per-user tokens, encrypted at rest, with no fallback to a shared token.
-- **Read-only by default.** The shared profile is read-only for tickets, wikis, documentation and databases.
-- **Writes need a human.** Any write is shown as an exact preview and runs only after explicit confirmation.
-- **Evidence-checked answers.** Cited ids, versions and paths are verified against tool outputs: 119 of 119 injected fabrications were caught in tests.
-- **Isolated users.** Separate history, evidence and memory per user, secrets redacted from logs and traces.
-
-## What it looks like in practice
-
-- **Database analysis.** Asked whether a batch ran on an environment, it locates the environment, checks service health, queries the database read-only and reports each session with its status.
-- **End-to-end API testing.** Given a story and a deployment, it reads the acceptance criteria, inspects the code change, calls the live API and reports which criteria pass and which one fails, with the line of code responsible.
-- **Case investigation.** One question takes a support case to a grounded answer with likely causes and next actions.
-- **Test-pack impact analysis.** It reads the result files of a regression pack and separates the differences explained by a known fix from the ones caused by something else.
-- **Full test automation.** It drives the API and a browser tool to test a feature on a live environment.
-- **Services debugging.** Asked why a web client would not start, it found the root cause in the startup logs in about five minutes, without restarting or changing anything.
-
-## How we develop it
-
-In sprints, with a small backlog shared across the team: workflow coverage from the technical team's wiki, automation scripts, a case-learning replay baseline on a labelled set of cases with a hold-out split, decision-tree design and a retrieval study.
+The browser side runs on LangGraph with a Chainlit interface. Specialists cover investigating, verifying, comparing, documenting, planning and answering. Both entry points share the same skills and scripts, so an improvement lands in both.
 
 ## What is next
 
-The goal is to reach the right answer more often, with fewer misdirected steps: investigator calibration and ranked prior-case search, decision trees encoded in the agent, targeted RAG over validated solutions, and a shared hosted gateway for the whole finance team.
+Reaching the right answer more often, in fewer steps: decision trees encoded in the agent, ranked search over prior cases, and targeted retrieval over validated solutions.
 
 A live walk-through is available in interview.
